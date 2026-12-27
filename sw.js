@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tamansari-hub-v2';
+const CACHE_NAME = 'tamansari-hub-v3';
 const STATIC_ASSETS = [
   './',
   './index.html',
